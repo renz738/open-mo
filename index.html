@@ -64,22 +64,25 @@
 
     <script>
         const messages = [
-            "YAY! 💕 You made my heart so happy!",
-            "Best YES ever 🥰",
-            "Valentine secured 💘",
-            "I’m smiling so hard right now 😍",
-            "This just became my favorite day 💖"
+            "Yun oh alam mo ah gago",
+            "Best YES ever 🥰,tanginamo",
+            "Nice one wala ka naman magagawa kung di mag yes din eh",
+            "shit AHAHHAHHAHA nag yes amp",
+            "This shit just became my favorite day 💖",
+            "I love you :3",
+            "ulol"
+            
         ];
 
         function yesClicked() {
-            // play music
+            // play music dito pero di gumagana eh
             document.getElementById("music").play();
 
-            // random sweet message
+            // random sweet message titeee
             const msg = messages[Math.floor(Math.random() * messages.length)];
             document.getElementById("message").innerText = msg;
 
-            // confetti 🎉
+            // boom boom pow
             confetti({
                 particleCount: 200,
                 spread: 70,
@@ -97,7 +100,7 @@
             noBtn.style.top = y + "px";
         }
 
-        // place NO button initially
+        // burat hihi
         moveNo();
     </script>
 
